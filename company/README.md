@@ -1,18 +1,13 @@
-# Company
+# Company resources
 
-This directory contains approved corporate information for Menisphere Technologies.
+This directory contains company information and organization-level repository documentation for Menisphere Technologies Pvt. Ltd.
 
-## Company resources
+## Resources
 
-- [Company Profile](./company-profile.md) — overview, purpose, mission, vision, focus areas and company details.
-- [Brand Guidelines](./brand-guidelines.md) — brand naming, voice, visual direction and usage principles.
-
-## Recommended future documents
-
-- `leadership.md` — approved leadership biographies and responsibilities.
-- `contact.md` — official communication channels.
-- `brand-assets/` — approved logo files and visual assets.
+- [Company profile](./company-profile.md) — company purpose, mission, focus areas, and verified company details.
+- [Brand guidelines](./brand-guidelines.md) — naming, voice, and visual direction. Visual tokens remain proposed pending approved brand assets.
+- [Organization repository directory](./repositories.md) — repository purpose, category, inspected status, and technology evidence.
 
 ## Publishing standard
 
-Only publish information that has been reviewed and approved by the company. Keep claims factual, identify the date of the latest review, and avoid exposing personal or confidential information.
+Publish only reviewed and current information. Keep planned, draft, and released product capabilities distinct. Do not expose confidential information, personal data, or credentials. Verify legal and external-facing claims before publication.

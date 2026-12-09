@@ -1,98 +1,53 @@
-# Menisphere
+# Menisphere Technologies — Documentation
 
-<p align="center">
-  <strong>MENISPHERE TECHNOLOGIES</strong><br/>
-  <em>Building practical technology for a more connected, intelligent world.</em>
-</p>
+This repository is the documentation home for **Menisphere Technologies Pvt. Ltd.** It provides the company overview, product direction, brand guidance, organizational policies, and developer contribution guidance.
 
-<p align="center">
-  <img alt="Status" src="https://img.shields.io/badge/company-technology%20startup-172554?style=flat-square" />
-  <img alt="Repository" src="https://img.shields.io/badge/repository-official%20documentation-0f766e?style=flat-square" />
-  <img alt="Maintained" src="https://img.shields.io/badge/maintained-by%20Menisphere-475569?style=flat-square" />
-</p>
+> Build useful technology. Connect people and information. Apply AI responsibly.
 
----
+## Company
 
-Welcome to the official documentation hub for **Menisphere Technologies**. This repository is the source of truth for approved company information, product documentation, policies, legal materials, and investor-facing resources.
-
-> **Our principle:** Build useful technology, earn trust through transparency, and scale with strong foundations.
-
-## About Menisphere
-
-Menisphere is a technology company focused on building digital products and intelligent systems that solve practical problems. Our work spans software, AI-enabled experiences, connected systems, and tools designed around real-world needs.
-
-This repository is maintained to keep company information consistent, accessible, and reviewable as the organisation evolves.
-
-## Explore the documentation
-
-| Area | What you'll find |
-| --- | --- |
-| [Company](./company/) | Company overview, mission, vision, leadership, brand and contact information |
-| [Products & Roadmap](./roadmap/) | Product briefs, release plans, milestones and future direction |
-| [Legal](./legal/) | Privacy, terms, agreements and other approved legal documents |
-| [Policies](./policies/) | Internal operating, security, privacy and workplace policies |
-| [Investor](./investor/) | Approved company profiles, pitch materials and investor updates |
-
-## Products and initiatives
-
-### GenKrishi
-**GenKrishi** is Menisphere's agriculture-focused digital platform concept, bringing together farmer-oriented information and digital tools. Its planned capabilities include crop-health assistance, local weather and market information, and connections between farmers and buyers.
-
-Product capabilities, availability, geographic coverage, integrations and performance claims must be documented only when verified. See the [product roadmap](./roadmap/) for approved updates.
-
-## Company snapshot
-
-| Field | Information |
-| --- | --- |
-| Company | Menisphere Technologies |
+| Detail | Information |
+|---|---|
+| Company | Menisphere Technologies Pvt. Ltd. |
 | Founder & CEO | Prashant Meni |
-| Base | Bengaluru, Karnataka, India |
-| Official organisation | [github.com/menisphere-tech](https://github.com/menisphere-tech) |
+| Location | Bengaluru, Karnataka, India |
+| Website | [menisphere.tech](https://menisphere.tech) |
+| GitHub | [menisphere-tech](https://github.com/menisphere-tech) |
 
-## Documentation standards
+## Product
 
-To keep this repository reliable:
+**GenKrishi** is Menisphere's agriculture technology platform initiative. Its product brief describes the problem space, intended users, capability areas, product principles, and trust requirements. Planned capabilities must not be represented as shipped functionality without release verification.
 
-1. **One source of truth.** Publish approved, current information here rather than maintaining conflicting copies.
-2. **Be precise.** Distinguish shipped capabilities from prototypes, plans and research.
-3. **Protect sensitive information.** Never commit credentials, API keys, personal data, confidential contracts or private customer information.
-4. **Review before publishing.** Legal, privacy, security, financial and investor-facing materials require the appropriate review before being represented as approved.
-5. **Keep history clear.** Use descriptive file names, meaningful commits and dated release notes where relevant.
+- [GenKrishi product brief](./roadmap/genkrishi-product-brief.md)
 
-## Repository structure
+The autonomous smart farming drone college major project is separate from Menisphere's startup portfolio.
 
-```text
-.
-├── company/                 # Company profile, leadership and brand resources
-├── investor/                # Approved investor-facing information
-├── legal/
-│   ├── contracts/           # Approved agreements and contract templates
-│   ├── nda/                 # Non-disclosure agreements
-│   ├── privacy-policy/      # Privacy documentation
-│   └── terms-of-service/    # Terms and service conditions
-├── policies/                # Company policies and operating standards
-└── roadmap/                 # Product briefs, milestones and release plans
-```
+## Documentation map
 
-## Contributing to this repository
+| Area | Contents |
+|---|---|
+| [Company](./company/) | Company profile, brand guidance, and organizational information |
+| [Roadmap](./roadmap/) | Product briefs and roadmap material |
+| [Policies](./policies/) | Organizational policy documents |
+| [Legal](./legal/) | Index and approved legal documents |
+| [Investor](./investor/) | Reviewed investor-facing material |
+| [Contributing](./CONTRIBUTING.md) | Documentation contribution process |
+| [Security](./SECURITY.md) | Responsible security reporting guidance |
 
-This repository is an official company reference. Changes should be accurate, professionally written, appropriately reviewed, and aligned with the latest approved company decisions.
+## Engineering principles
 
-- Use a clear, specific pull request title.
-- Explain why the change is needed and which documents are affected.
-- Do not publish draft legal or investor statements as approved content.
-- Remove outdated information when replacing it.
-- Add an owner and review date to policies and operational documents where appropriate.
+- Keep statements factual and distinguish shipped, in-development, and planned work.
+- Prefer maintainable documentation over duplicated or decorative content.
+- Do not commit credentials, private customer information, or confidential material.
+- Include data source, freshness, and limitations when documenting data-dependent features.
+- Require appropriate internal review before presenting legal, financial, security, or investor material as approved.
 
-## Contact
+## Contributing
 
-For company and repository-related enquiries, use the official Menisphere organisation page:
+Read [CONTRIBUTING.md](./CONTRIBUTING.md) before submitting changes. Check existing documents before adding new ones, validate relative links, and label drafts and planned work clearly.
 
-**[Menisphere Technologies on GitHub](https://github.com/menisphere-tech)**
+## Security
 
----
+Do not disclose exploitable vulnerability details or credentials in public issues. Follow [SECURITY.md](./SECURITY.md) for responsible reporting.
 
-<p align="center">
-  <strong>Menisphere Technologies</strong><br/>
-  <sub>Official documentation • Bengaluru, India</sub>
-</p>
+For company information, visit [menisphere.tech](https://menisphere.tech) or the [GitHub organization](https://github.com/menisphere-tech).
