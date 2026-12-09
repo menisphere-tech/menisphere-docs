@@ -2,12 +2,16 @@
 
 This directory contains approved corporate information for Menisphere Technologies.
 
-## Recommended documents
+## Company resources
 
-- `overview.md` — company overview, mission, vision and focus areas.
-- `leadership.md` — leadership biographies and responsibilities approved for public use.
-- `brand-guidelines.md` — name usage, logo references, tone of voice and visual identity.
+- [Company Profile](./company-profile.md) — overview, purpose, mission, vision, focus areas and company details.
+- [Brand Guidelines](./brand-guidelines.md) — brand naming, voice, visual direction and usage principles.
+
+## Recommended future documents
+
+- `leadership.md` — approved leadership biographies and responsibilities.
 - `contact.md` — official communication channels.
+- `brand-assets/` — approved logo files and visual assets.
 
 ## Publishing standard
 
