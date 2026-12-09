@@ -26,7 +26,8 @@ The autonomous smart farming drone college major project is separate from Menisp
 
 | Area | Contents |
 |---|---|
-| [Company](./company/) | Company profile, brand guidance, and organizational information |
+| [Company](./company/) | Company profile and brand guidance |
+| [Repository inventory](./company/repository-inventory.md) | Organization repository roles, current status, and architecture notes |
 | [Roadmap](./roadmap/) | Product briefs and roadmap material |
 | [Policies](./policies/) | Organizational policy documents |
 | [Legal](./legal/) | Index and approved legal documents |
