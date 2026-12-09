@@ -21,13 +21,14 @@ Welcome to the official documentation hub for **Menisphere Technologies**. This 
 
 Menisphere is a technology company focused on building digital products and intelligent systems that solve practical problems. Our work spans software, AI-enabled experiences, connected systems, and tools designed around real-world needs.
 
-This repository is maintained to keep company information consistent, accessible, and reviewable as the organisation evolves.
+We are building a multi-domain engineering ecosystem across AI and research, software engineering, platform and cloud, hardware and connected systems, product design, and security. This is our operating model; team staffing and active workstreams will be represented accurately as they are established.
 
 ## Explore the documentation
 
 | Area | What you'll find |
 | --- | --- |
 | [Company](./company/) | Company overview, mission, vision, leadership, brand and contact information |
+| [Engineering Handbook](./company/engineering-handbook.md) | Domain collaboration, repository ownership, development workflow, quality and security standards |
 | [Products & Roadmap](./roadmap/) | Product briefs, release plans, milestones and future direction |
 | [Legal](./legal/) | Privacy, terms, agreements and other approved legal documents |
 | [Policies](./policies/) | Internal operating, security, privacy and workplace policies |
@@ -36,7 +37,8 @@ This repository is maintained to keep company information consistent, accessible
 ## Products and initiatives
 
 ### GenKrishi
-**GenKrishi** is Menisphere's agriculture-focused digital platform concept, bringing together farmer-oriented information and digital tools. Its planned capabilities include crop-health assistance, local weather and market information, and connections between farmers and buyers.
+
+**GenKrishi** is an agriculture-focused digital product initiative within Menisphere, bringing together farmer-oriented information and digital tools. Its product direction includes crop-health assistance, local weather and market information, and connections between farmers and buyers.
 
 Product capabilities, availability, geographic coverage, integrations and performance claims must be documented only when verified. See the [product roadmap](./roadmap/) for approved updates.
 
@@ -61,15 +63,11 @@ To keep this repository reliable:
 
 ## Repository structure
 
-```text
+```
 .
-├── company/                 # Company profile, leadership and brand resources
+├── company/                 # Company profile, engineering handbook and brand resources
 ├── investor/                # Approved investor-facing information
-├── legal/
-│   ├── contracts/           # Approved agreements and contract templates
-│   ├── nda/                 # Non-disclosure agreements
-│   ├── privacy-policy/      # Privacy documentation
-│   └── terms-of-service/    # Terms and service conditions
+├── legal/                   # Approved legal documents
 ├── policies/                # Company policies and operating standards
 └── roadmap/                 # Product briefs, milestones and release plans
 ```
